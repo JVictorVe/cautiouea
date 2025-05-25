@@ -1,4 +1,4 @@
-# development
+# GoldTraderEA
 
 mok
 =====================
